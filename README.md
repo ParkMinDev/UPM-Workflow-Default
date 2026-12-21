@@ -14,7 +14,7 @@ Children align from the parent's top-left rectangle corner in sibling order. Dir
 
 Install the package, select `ParkMinDev.UPM.Workflow.Default` in Package Manager, and import the samples you need.
 
-Sample assets are stored under `Samples/Project Structure` and `Samples/UI Prefabs`; package sample entries point to these paths.
+Unity keeps `Samples~/Project Structure` and `Samples~/UI Prefabs` outside the Asset Database until you import them from Package Manager.
 
 - `Project Structure` provides a starter scene, folder structure, and common prefabs.
 - `UI Prefabs` provides reusable UI prefabs.
